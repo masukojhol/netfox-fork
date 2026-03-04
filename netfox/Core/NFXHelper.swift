@@ -55,6 +55,11 @@ extension NFXColor {
     class func NFXOrangeColor() -> NFXColor {
         return NFXColor.init(netHex: 0xec5e28)
     }
+
+    // GME Primary Color (#FD4949)
+    class func NFXGMEPrimaryColor() -> NFXColor {
+        return NFXColor.init(netHex: 0xFD4949)
+    }
     
     class func NFXGreenColor() -> NFXColor {
         return NFXColor.init(netHex: 0x38bb93)

@@ -23,7 +23,7 @@ class NFXListController_iOS: NFXListController, UITableViewDelegate, UITableView
     override func viewDidLoad() {
         super.viewDidLoad()
         
-        title = "Requests"
+        title = "GME Request"
         
         edgesForExtendedLayout = UIRectEdge.all
         extendedLayoutIncludesOpaqueBars = true
@@ -55,8 +55,8 @@ class NFXListController_iOS: NFXListController, UITableViewDelegate, UITableView
         searchController.dimsBackgroundDuringPresentation = false
         searchController.searchBar.autoresizingMask = [.flexibleWidth]
         searchController.searchBar.backgroundColor = UIColor.clear
-        searchController.searchBar.barTintColor = UIColor.NFXOrangeColor()
-        searchController.searchBar.tintColor = UIColor.NFXOrangeColor()
+        searchController.searchBar.barTintColor = UIColor.NFXGMEPrimaryColor()
+        searchController.searchBar.tintColor = UIColor.NFXGMEPrimaryColor()
         searchController.searchBar.searchBarStyle = .minimal
         searchController.view.backgroundColor = UIColor.clear
         

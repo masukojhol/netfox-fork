@@ -43,7 +43,7 @@ class NFXGenericController: NFXViewController {
         
         for match in matchesBodyHeaders {
             tempMutableString.addAttribute(.font, value: NFXFont.NFXFontBold(size: 14), range: match.range)
-            tempMutableString.addAttribute(.foregroundColor, value: NFXColor.NFXOrangeColor(), range: match.range)
+            tempMutableString.addAttribute(.foregroundColor, value: NFXColor.NFXGMEPrimaryColor(), range: match.range)
         }
         
         let regexKeys = try! NSRegularExpression(pattern: "\\[.+?\\]", options: NSRegularExpression.Options.caseInsensitive)
