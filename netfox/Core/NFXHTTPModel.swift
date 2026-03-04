@@ -4,6 +4,8 @@
 //
 //  Copyright © 2016 netfox. All rights reserved.
 //
+//  FORKED: Made saveRequest() and saveResponse() public for custom log injection
+//
 
 import Foundation
 fileprivate func < <T : Comparable>(lhs: T?, rhs: T?) -> Bool {
@@ -47,7 +49,7 @@ fileprivate func < <T : Comparable>(lhs: T?, rhs: T?) -> Bool {
     
     @objc public var noResponse = true
     
-    func saveRequest(_ request: URLRequest) {
+    public func saveRequest(_ request: URLRequest) {
         requestDate = Date()
         requestTime = getTimeFromDate(requestDate!)
         requestURL = request.getNFXURL()
@@ -61,7 +63,7 @@ fileprivate func < <T : Comparable>(lhs: T?, rhs: T?) -> Bool {
         requestCurl = request.getCurl()
     }
     
-    func saveRequestBody(_ request: URLRequest) {
+    public func saveRequestBody(_ request: URLRequest) {
         saveRequestBodyData(request.getNFXBody())
     }
     
@@ -73,7 +75,7 @@ fileprivate func < <T : Comparable>(lhs: T?, rhs: T?) -> Bool {
         responseDate = Date()
     }
     
-    func saveResponse(_ response: URLResponse, data: Data) {
+    public func saveResponse(_ response: URLResponse, data: Data) {
         noResponse = false
         responseDate = Date()
         responseTime = getTimeFromDate(responseDate!)
